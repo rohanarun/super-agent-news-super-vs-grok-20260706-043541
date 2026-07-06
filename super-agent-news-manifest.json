@@ -1,0 +1,53 @@
+{
+  "citations": [
+    {
+      "source": "Memeburn",
+      "title": "X launches MCP server to bring AI tools closer to real-time social data",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeDNsNHhkSXNETDFDbU5rZUlkcEQwX1hDZDNBdnNnSEEyZVFKZVl4RmNlaEg1cExQc1MwZDJxanFBN3hJc2xJemlvc0NjNURKOFhVNWNLc3ZtbloyWTVJa1kyc2VsVFF4RXpuUXRPT3pMZDN2MDJOOGlLOFBEeXlVZjRMeHJJdHZtbG94MEx5emdfWE5vNUVCVg"
+    },
+    {
+      "source": "Moneycontrol",
+      "title": "xAI rolls out Grok Voice AI Agent Builder",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPS3ZTMklnZmhoNlFmclA4UFVXcm5kMXctMnhTOFdJWGJweWUyRlBBenFUZVI2YVVKR3hwMFZLLUt6X1JJYzlCZXctN1ZBMWVEaXd2Sm5hc05IOWtNT3M3M3NubFRSQVhPdXItU1FmNjZUVTE4bmhFdU5IekoxdlJ3SUpIbEtQME1SdFVpbXRCTVlmMUU5UVQ1NU1BZS1Tb0otN0xpLWxCZkppTUFoYkxpV1h3dUNzbDRnd2FTR2ZlOThTcFpDODIwbTRwMm9SenMtRG8zclJ2LWJtSU9IZDZ6eGowNmd0WU9uRWQ1emlfUlFzQdIB9wFBVV95cUxPZ1FBS3BBRzlVOE56bmhEWDZpNTlSeHRiZFh5aUt4WDk1NkVCQ3FTRkpicERlMGJEREQ5UjBYSU1PNGdFSEp0ZV9xSnlNVVU0ZTVlcVg3OHF3dnVJN2hBVEFDYUs0LW1kajZnMHFiS1JqUDllaDV0VUd0dUh2MU05UmZVbV93VjlKdDlndm5IRS1ZcGotckxDYlFLZzRXUFlueTdrOUdQTlFVX09xSUJKX3FqTmtFQjVZZ2xING1GczE3OU80VklkR3c3bVR0SFZuU1ctY2tlLXcyOWpDMTNWTk9ZV0JjSUNwQ2FFVHpfSlJUMGhTNTM0"
+    },
+    {
+      "source": "Memeburn",
+      "title": "Google gives Gemini 3.5 Flash computer use for AI agents",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdmotdWlXYzdiUUVaeXZQaDJkcVB5bzlfcWROWldtd2JjZXdoeEVVR0U4X3ZyZjR2cElfVXh1dXlhZG84YXlseWRDRmtlY2E2RWZ4Vno5RGp6LTRBbU04bXVDYWprOEJXaVJ1bG9jeFdMSFpmX216N1l6LXQwRW9SYk1uQk4"
+    },
+    {
+      "source": "TradingView",
+      "title": "AI agent development hasn\u2019t accelerated as expected, Zuckerberg says",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMGtRZUllbXdTTHpwYktZTU1fQmRyVzFDdXAwczJVdXJhS01wc0FlbFR2Uzk1LS1LYkZDdnJyWjFyRUcwT3BHTHVKVGhIVS1iT0htUTRqeEctVHZSSHNycUxLSXFwOWJOU05FcmQxaWtNV3IzdWszbXZFMkNmV01wT08wSjVXZVlONjRBNlBsS3QyNHpUdC1kMi1obkZZdWZvZEJvMjYtdVZiVi1oWHFjdG1LTDRFNDFOeTdhWGlyaVp5aFlBLW1oVkoxSQ"
+    },
+    {
+      "source": "Google DeepMind",
+      "title": "Introducing the Gemini computer use model",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-computer-use-model/"
+    },
+    {
+      "source": "MIT News",
+      "title": "Q&A: What is agentic AI today?",
+      "url": "https://news.mit.edu/2025/qa-what-agentic-ai-today-and-what-do-we-want-it-be"
+    }
+  ],
+  "design_plan": "Python RNG Execution: seed=hash('Super vs Grok|competitor_comparison|people comparing Super with Grok|2026-07-06T04:34:50.002527+00:00') \u2192 architecture=comparison-lab, typography=Cabinet Grotesk, components=[decision-matrix, workflow-playbook-timeline, source-card-dossier], GSAP=[pinned-chapter-scroll, hover-physics]. AIDA Check: Hero (Attention), comparison + proof (Interest), motion/media + guide (Desire), CTA band (Action). Font Selection: Cabinet Grotesk (headlines/body). Hero Math Verification: clamp headline constrained to ~2.4 lines at 1200px. Bento Density Verification: compare-grid uses grid-auto-flow:dense. GSAP Motion Selection: scroll-triggered fades + hover physics guarded. Label Sweep & Button Check: primary CTA black pill, secondary high-contrast white.",
+  "generated_at": "2026-07-06T04:35:48.294547+00:00",
+  "headline": "Super vs Grok: choosing a personal AI agent for real computer work",
+  "site_brief": {
+    "audience": "people comparing Super with Grok",
+    "competitor": "Grok",
+    "goal": "Create a fair but persuasive competitor comparison page for Super vs Grok. Use supplied sources for current facts, avoid fake claims, and make the practical argument that Super is better suited for repeated computer-use work because its cache can lower repeated execution cost. Include a long-form buyer guide with a decision matrix, migration checklist, how-to evaluation plan, and source-backed caveats.",
+    "kind": "competitor_comparison",
+    "queries": [
+      "Grok AI agent",
+      "Grok AI assistant",
+      "Grok automation",
+      "personal AI agents",
+      "computer use AI agent"
+    ],
+    "slug": "super-vs-grok",
+    "title": "Super vs Grok"
+  },
+  "summary": "A fair, source-backed comparison of Super and Grok for people evaluating personal AI agents in 2026. Grok excels at real-time and social-context intelligence, while Super is positioned for repeated computer-use workflows thanks to its reusable computer-use cache. Includes a long-form buyer field guide, evaluation workflow, checklist, risks, FAQs, and structured data."
+}
